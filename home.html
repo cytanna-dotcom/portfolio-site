@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>CatsSite</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<!--Dark mode Button-->
+		<div class="top-bar">
+			<button id="darkmodeBtn">darkmode</button>
+		</div>
+
+		<!--Welcome box main-->
+		<div class="welcome-box">
+			<h1>Hey Im Cat!</h1>
+			<p>I build simple functional, websites with different asthetics!</p>
+
+			<!--Navigation Buttons-->
+			<div>
+				<button onclick="openPopup('aboutPopup')">About Me</button>
+				<button onclick="openPopup('contactPopup')">Contact</button>
+				<button onclick="openPopup('faqPopup')">FAQ</button>
+			</div>
+			<!--Content controls/popups-->
+			<div id="aboutPopup" class="popup">
+				<div class="popup-header">
+					<span>About me</span>
+					<button class="close-btn" onclick="closePopup('aboutPopup')">
+						X
+					</button>
+				</div>
+				<div class="popup-content">
+					<p>info goes here</p>
+				</div>
+			</div>
+
+			<div id="contactPopup" class="popup">
+				<div class="popup-header">
+					<span>Contact</span>
+					<button class="close-btn" onclick="closePopup('contactPopup')">
+						X
+					</button>
+				</div>
+				<div class="popup-content">
+					<p>info goes here</p>
+				</div>
+			</div>
+
+			<div id="faqPopup" class="popup">
+				<div class="popup-header">
+					<span>FAQ</span>
+					<button class="close-btn" onclick="closePopup('faqPopup')">X</button>
+				</div>
+				<div class="popup-content">
+					<p>info goes here</p>
+				</div>
+			</div>
+		</div>
+
+		<div id="darkmodTgle" class="popup">Dark Mode</div>
+
+		<!--Projects Container-->
+		<section class="projectsRow">
+			<h1>Featured projects</h1>
+			<div class="projects-grid">
+				<div class="project-card">
+					<img src="images/kittytest.webp" />
+					<h3>Project Title</h3>
+					<p>Description of the project</p>
+				</div>
+
+				<div class="project-card">
+					<img src="images/kittytest.webp" />
+					<h3>Project Title</h3>
+					<p>Description of the project</p>
+				</div>
+
+				<div class="project-card">
+					<img src="images/kittytest.webp" />
+					<h3>Project Title</h3>
+					<p>Description of the project</p>
+				</div>
+
+				<div class="project-card">
+					<img src="images/kittytest.webp" />
+					<h3>Project Title</h3>
+					<p>Description of the project</p>
+				</div>
+			</div>
+		</section>
+
+		<script src="script.js"></script>
+	</body>
+</html>
